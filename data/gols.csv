@@ -1,0 +1,152 @@
+id_gol,id_partida,equipe,lado,n_atleta,atleta,minuto,tipo
+1,2,Cruzeiro,home,55,Ana Flávia,92,NR
+2,2,Cruzeiro,home,99,Letícia Alves,72,NR
+3,2,Cruzeiro,home,15,Michelle Romero,71,NR
+4,2,Cruzeiro,home,15,Michelle Romero,68,NR
+5,2,Cruzeiro,home,11,Gabriela Rodriguez,46,NR
+6,2,Cruzeiro,home,43,Ana Flávia,41,NR
+7,2,Cruzeiro,home,23,Rafa Levis,36,NR
+8,2,Cruzeiro,home,11,Gabriela Rodriguez,27,NR
+9,2,Cruzeiro,home,17,Radija,12,NR
+10,3,América,away,9,Dani Ortolan,81,NR
+11,3,América,away,77,Anna Clara  Araujo Silva,72,NR
+12,3,América,away,9,Dani Ortolan,70,NR
+13,3,América,away,11,Ana Júlia,62,NR
+14,3,América,away,11,Ana Júlia,46,NR
+15,3,América,away,17,Thaíni Nunes,22,NR
+16,4,Democrata-GV,away,9,Ana Carolina Oliveira Negrao,60,NR
+17,4,Araguari,home,4,Maria Eduarda Sampaio Torres ,59,FT
+18,4,Democrata-GV,away,11,Maria Eduarda Santana Cardoso,55,NR
+19,4,Democrata-GV,away,11,Maria Eduarda Santana Cardoso,48,NR
+20,4,Democrata-GV,away,9,Ana Carolina Oliveira Negrao,37,PN
+21,4,Araguari,home,7,Izabela Cristina De Oliveira Mine,14,PN
+22,4,Democrata-GV,away,9,Ana Carolina Oliveira Negrao,10,PN
+23,5,Atlético,away,55,Maria Eduarda Pimenta de Oliveira,94,NR
+24,5,Atlético,away,23,Hingredy Talita Da Silva Carvalhais,53,NR
+25,5,Atlético,away,8,Laura Pereira Maria,43,FT
+26,5,América,home,9,Dani Ortolan,7,NR
+27,6,Itabirito,home,20,Bruna Victória,82,NR
+28,6,Itabirito,home,20,Bruna Victória,79,PN
+29,6,Cruzeiro,away,33,Vitória Calhau,62,FT
+30,6,Cruzeiro,away,28,Mariana Andrade,40,NR
+31,6,Cruzeiro,away,20,Marília da Cruz Furiel,12,NR
+32,6,Itabirito,home,11,Juliana Silva de Faria,7,NR
+33,7,Cruzeiro,away,33,Vitória Calhau,78,PN
+34,7,Cruzeiro,away,28,Mariana Andrade,69,NR
+35,7,Cruzeiro,away,10,Byanca Brasil,50,NR
+36,7,Cruzeiro,away,23,Rafa Levis,30,NR
+37,8,Itabirito,home,21,Elisvania de Paz de Sousa,80,NR
+38,8,Itabirito,home,30,Tamires Santos De Souza,71,NR
+39,8,América,away,9,Dani Ortolan,48,NR
+40,8,América,away,9,Dani Ortolan,13,NR
+41,8,Itabirito,home,11,Juliana Silva de Faria,12,NR
+42,9,Venda Nova,home,3,Lara Eduarda Nunes Costa,40,NR
+43,9,Araguari,away,9,Stephany Victoria De Farias,8,NR
+44,10,América,home,11,Ana Júlia,76,NR
+45,10,Venda Nova,away,9,Taislene Santos Vieira,72,NR
+46,10,América,home,9,Dani Ortolan,41,NR
+47,10,América,home,9,Dani Ortolan,32,NR
+48,10,América,home,9,Dani Ortolan,23,NR
+49,10,América,home,17,Thaíni Nunes,19,NR
+50,10,América,home,9,Dani Ortolan,15,NR
+51,11,Atlético,home,9,Anny Marabá,72,NR
+52,11,Atlético,home,55,Maria Eduarda Pimenta de Oliveira,23,NR
+53,11,Democrata-GV,away,3,Bruna Jeany Pereira Firmo,4,GC
+54,12,Cruzeiro,home,20,Marília da Cruz Furiel,85,NR
+55,12,Cruzeiro,home,28,Mariana Andrade,81,NR
+56,12,Cruzeiro,home,23,Rafa Levis,76,NR
+57,12,Cruzeiro,home,8,Gisseli,71,NR
+58,12,Cruzeiro,home,55,Ana Flávia,66,NR
+59,12,Cruzeiro,home,23,Rafa Levis,63,NR
+60,12,Cruzeiro,home,99,Letícia Alves,59,NR
+61,12,Cruzeiro,home,20,Marília da Cruz Furiel,48,NR
+62,12,Cruzeiro,home,23,Rafa Levis,41,NR
+63,12,Cruzeiro,home,7,Vanessinha,38,NR
+64,12,Cruzeiro,home,93,Pri Back,35,NR
+65,12,Araguari,away,6,Paloma Yasmin Cotosck Dias ,29,GC
+66,12,Cruzeiro,home,7,Vanessinha,23,NR
+67,12,Cruzeiro,home,11,Gabriela Rodriguez,17,NR
+68,12,Cruzeiro,home,10,Byanca Brasil,11,FT
+69,12,Araguari,away,2,Thalita Pereira Brito Viana,5,GC
+70,13,Atlético,away,18,Cindy Mariel Ramos Benitez,87,NR
+71,13,Atlético,away,7,Kelen Bender,83,NR
+72,13,Atlético,away,18,Cindy Mariel Ramos Benitez,73,NR
+73,13,Atlético,away,55,Maria Eduarda Pimenta de Oliveira,71,NR
+74,13,Atlético,away,55,Maria Eduarda Pimenta de Oliveira,57,NR
+75,13,Atlético,away,10,Isadora Damasceno Freitas,51,NR
+76,13,Atlético,away,9,Anny Marabá,50,NR
+77,13,Atlético,away,55,Maria Eduarda Pimenta de Oliveira,47,NR
+78,13,Atlético,away,8,Laura Pereira Maria,40,NR
+79,13,Atlético,away,55,Maria Eduarda Pimenta de Oliveira,37,NR
+80,13,Atlético,away,55,Maria Eduarda Pimenta de Oliveira,24,NR
+81,14,Cruzeiro,home,99,Letícia Alves,19,NR
+82,15,Itabirito,away,17,Verônica Marques,62,NR
+83,15,Itabirito,away,9,Bruna Marques,61,NR
+84,15,Itabirito,away,9,Bruna Marques,49,NR
+85,15,Itabirito,away,17,Verônica Marques,44,NR
+86,15,Itabirito,away,11,Juliana Silva De Faria,41,NR
+87,15,Itabirito,away,9,Bruna Marques,39,NR
+88,15,Itabirito,away,17,Verônica Marques,36,NR
+89,15,Itabirito,away,27,Aryane Pereira De Moura,25,NR
+90,15,Itabirito,away,20,Bruna Victória,11,PN
+91,16,Araguari,home,9,Stephany Victoria De Farias,93,NR
+92,16,Itabirito,away,9,Bruna Marques,75,NR
+93,16,Itabirito,away,20,Bruna Victória,69,FT
+94,16,Itabirito,away,17,Verônica Marques,54,NR
+95,16,Itabirito,away,27,Aryane Pereira De Moura,48,NR
+96,16,Itabirito,away,30,Tamires Santos De Souza,45,NR
+97,16,Itabirito,away,9,Bruna Marques,38,NR
+98,16,Itabirito,away,17,Verônica Marques,34,NR
+99,17,Cruzeiro,away,8,Gisseli,79,NR
+100,17,Atlético,home,55,Maria Eduarda Pimenta de Oliveira,63,NR
+101,17,Cruzeiro,away,33,Vitória Calhau,58,NR
+102,17,Atlético,home,14,Bárbara Santos,48,NR
+103,17,Cruzeiro,away,10,Byanca Brasil,23,NR
+104,17,Atlético,home,55,Maria Eduarda Pimenta de Oliveira,21,PN
+105,17,Cruzeiro,away,26,Isadora Amaral,10,NR
+106,18,Democrata-GV,home,17,Geovanna Macedo De Lima Bomfim,91,NR
+107,18,Democrata-GV,home,11,Livia Teixeira Barbosa Dos Santos,77,NR
+108,18,Democrata-GV,home,9,Ana Carolina Oliveira Negrao,69,NR
+109,18,Democrata-GV,home,10,Renata Araujo Da Silva,63,FT
+110,19,América,home,17,Thaíni Nunes,69,NR
+111,19,América,home,10,Luaninha Theodoro,63,NR
+112,19,América,home,9,Dani Ortolan,38,NR
+113,19,América,home,9,Dani Ortolan,36,NR
+114,19,América,home,17,Thaíni Nunes,31,NR
+115,19,América,home,10,Luaninha Theodoro,23,NR
+116,19,América,home,10,Luaninha Theodoro,20,NR
+117,20,Itabirito,home,11,Juliana Silva de Faria,92,NR
+118,20,Itabirito,home,11,Juliana Silva de Faria,90,NR
+119,20,Democrata-GV,away,15,Joana Darc Pereira Freitas,63,NR
+120,20,Itabirito,home,9,Bruna Marques,57,NR
+121,20,Itabirito,home,9,Bruna Marques,56,NR
+122,20,Itabirito,home,5,Laura de la Torre,43,NR
+123,20,Itabirito,home,20,Bruna Victória,28,PN
+124,20,Itabirito,home,5,Laura de la Torre,25,NR
+125,20,Itabirito,home,27,Aryane Pereira De Moura,9,NR
+126,21,Atlético,away,39,Kailaine Azevedo Dos Santos,93,NR
+127,21,Atlético,away,33,Maiara Dos Santos Guimaraes,86,NR
+128,21,Atlético,away,18,Cindy Mariel Ramos Benitez,83,NR
+129,21,Venda Nova,home,15,Vitoria Ruas Ferreira,77,NR
+130,21,Atlético,away,26,Tayane,68,NR
+131,21,Atlético,away,38,Ludy,59,NR
+132,21,Atlético,away,15,Marta Edyth,57,NR
+133,21,Atlético,away,9,Anny Marabá,47,NR
+134,21,Atlético,away,8,Laura Pereira Maria,38,NR
+135,21,Atlético,away,7,Kelen Bender,23,NR
+136,21,Atlético,away,9,Anny Marabá,18,NR
+137,22,América,home,11,Ana Júlia,94,PN
+138,22,Cruzeiro,away,21,Milena,83,NR
+139,22,Cruzeiro,away,10,Byanca Brasil,38,NR
+140,23,Atlético,home,55,Maria Eduarda Pimenta de Oliveira,58,PN
+141,23,Atlético,home,27,Thalita Santos Lacerda,7,NR
+142,24,Cruzeiro,home,55,Ana Flávia,56,NR
+143,24,América,away,17,Thaíni Nunes,52,NR
+144,24,América,away,9,Dani Ortolan,24,PN
+145,24,Cruzeiro,home,9,Letícia Moreno,22,NR
+146,24,Cruzeiro,home,10,Byanca Brasil,19,FT
+147,24,Cruzeiro,home,6,Isabela Cristina Silva Rodrigues ,2,FT
+148,25,Atlético,away,9,Anny Marabá,76,NR
+149,25,Itabirito,home,20,Bruna Victória,70,PN
+150,26,Atlético,away,27,Thalita Santos Lacerda,48,NR
+151,26,Cruzeiro,home,9,Letícia Moreno,47,NR
