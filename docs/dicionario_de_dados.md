@@ -1,8 +1,7 @@
 # Dicionário de dados
 
 Este documento descreve a estrutura das tabelas utilizadas no projeto.
-Os nomes dos campos devem ser conferidos com os CSVs finais antes da
-publicação.
+
 
 ## `partidas.csv`
 
@@ -11,14 +10,13 @@ Uma linha por partida.
   Campo              Descrição
   ------------------ -------------------------------------
   `id_partida`       Identificador único da partida
+  `fase`             Fase da competição
+  `data`             Data de realização da partida
+  `hora`             Horário de realização da partida
   `mandante`         Equipe mandante
   `gols_mandante`    Gols marcados pela equipe mandante
   `gols_visitante`   Gols marcados pela equipe visitante
   `visitante`        Equipe visitante
-
-A tabela de trabalho também contempla informações como fase, data e
-horário. Os nomes exatos desses campos devem ser confirmados no arquivo
-final.
 
 ## `gols.csv`
 
@@ -30,18 +28,23 @@ Uma linha por gol registrado.
   `id_partida`   Identificador da partida relacionada
   `equipe`       Equipe responsável pelo gol
   `lado`         Lado da partida associado ao registro
-  `n_atleta`     Número da atleta, quando disponível
-  `atleta`       Nome da atleta que marcou
+  `n_atleta`     Número da atleta
+  `atleta`       Nome da atleta
   `minuto`       Minuto em que o gol foi marcado
-  `tipo`         Tipo ou classificação do gol, conforme a fonte
+  `tipo`         Tipo de gol (Normal, Falta, Penalidade, Contra)
 
 O campo `id_partida` relaciona os registros de gols à tabela `partidas`.
 
 ## `equipes.csv`
 
 Cadastro das equipes participantes. A finalidade é padronizar os nomes
-utilizados nas demais tabelas. Os campos definitivos devem ser descritos
-após a conferência do CSV final.
+utilizados nas demais tabelas.
+
+Campo          Descrição
+  -------------- ------------------------------------------------
+  `id_equipe`    Identificador único da equipe
+  `nome_equipe`  Nome da equipe
+
 
 ## `participacoes.csv`
 
