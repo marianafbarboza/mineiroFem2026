@@ -20,13 +20,12 @@ placar da partida.
 campeonato-mineiro-feminino-2026/
 ├── README.md
 ├── data/
-│   ├── partidas.csv
-│   ├── gols.csv
 │   ├── equipes.csv
-│   └── participacoes.csv
+│   ├── gols.csv
+│   ├── participacoes.csv
+│   └── partidas.csv
 ├── notebooks/
-│   ├── 01_extracao_dados.ipynb
-│   └── 02_analise_dados.ipynb
+│   ├── mg_fem2026.ipynb
 └── docs/
     ├── dicionario_de_dados.md
     └── metodologia.md
@@ -56,7 +55,8 @@ para conhecer os campos e relacionamentos.
 
 Os dados foram levantados a partir das informações disponibilizadas pelo
 site A DEZ Futebol. Após a extração, os registros foram conferidos e
-ajustados manualmente na página da Federação Mineira de Futebol.
+ajustados manualmente, consultando as súmulas dos jogos na
+página da Federação Mineira de Futebol.
 
 Os procedimentos e critérios adotados estão descritos em
 [`docs/metodologia.md`](docs/metodologia.md).
