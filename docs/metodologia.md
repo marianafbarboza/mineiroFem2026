@@ -12,18 +12,16 @@ equipes.
 A principal fonte utilizada no levantamento foi o site A DEZ Futebol,
 consultado para obter informações sobre partidas, resultados e gols.
 Quando necessário, os registros podem ser comparados com outras fontes,
-como súmulas e publicações oficiais.
+como súmulas e publicações oficiais, da Federação Mineira de Futebol.
+As consultas foram realizadas no mês de novembro e dezembro de 2026.
 
-A fonte e a data de consulta devem ser registradas durante a manutenção
-do projeto.
 
 ## 3. Coleta e organização
 
 Os dados foram organizados em tabelas separadas:
 
 1.  **Partidas:** identificação do jogo, equipes envolvidas e placar.
-2.  **Gols:** partida relacionada, equipe, atleta, minuto e tipo de gol,
-    quando disponível.
+2.  **Gols:** partida relacionada, equipe, atleta, minuto e tipo de gol. 
 3.  **Equipes:** cadastro padronizado das equipes participantes.
 4.  **Participações:** estatísticas consolidadas por equipe.
 
@@ -42,9 +40,6 @@ identificar:
 -   Inconsistências nos nomes de atletas e equipes;
 -   Minutagem ou classificação do gol que precise de correção;
 -   Informações ausentes na fonte.
-
-Correções relevantes devem ser documentadas, indicando o campo alterado
-e a fonte utilizada para a conferência.
 
 ## 5. Regras de contagem
 
@@ -79,13 +74,4 @@ só, todo o desempenho de uma equipe.
 
 A análise depende da disponibilidade e consistência das fontes
 consultadas. Informações não disponibilizadas não devem ser inferidas.
-Divergências entre fontes devem ser registradas e verificadas antes da
-publicação de conclusões.
-
-## 8. Reprodutibilidade e atualização
-
-Os notebooks e arquivos CSV devem permitir que outras pessoas
-compreendam as etapas do trabalho. Mudanças na estrutura dos arquivos ou
-nos critérios de tratamento devem ser refletidas neste documento e no
-dicionário de dados.
-
+Em caso de divergências, foi considerado o dado presente na súmula da Federação Mineira de Futebol.
